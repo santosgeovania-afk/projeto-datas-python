@@ -1,5 +1,5 @@
 from datetime import date, timedelta
-from calculos import calcular_idade, dias_ate_data
+from calculos import calcular_idade, dias_ate_data, dias_desde_data
 
 
 def test_calcular_idade():
@@ -16,3 +16,11 @@ def test_dias_ate_data():
     resultado = dias_ate_data(data_futura)
 
     assert resultado == 10
+
+
+def test_dias_desde_data():
+    data_passada = date.today() - timedelta(days=20)
+
+    resultado = dias_desde_data(data_passada)
+
+    assert resultado == 20
