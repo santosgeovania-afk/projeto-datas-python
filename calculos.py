@@ -18,3 +18,10 @@ def dias_ate_data(data_futura):
     diferenca = data_futura - hoje
 
     return diferenca.days
+
+def dias_desde_data(data_passada):
+    hoje = date.today()
+
+    diferenca = hoje - data_passada
+
+    return diferenca.days
